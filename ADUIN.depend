@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1797691770 source:c:\coding\c++\tubes aduin\aduin\aduin.cpp
+	<iostream>
+	"ADUIN.h"
+
+1796538703 c:\coding\c++\tubes aduin\aduin\aduin.h
+	<iostream>
+	<string>
+
+1796544996 source:c:\coding\c++\tubes aduin\aduin\main.cpp
+	<iostream>
+	"ADUIN.h"
+
